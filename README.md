@@ -15,12 +15,9 @@
 
 ## 🛠️ Highlighted Projects
 
-
-<p align="center">
-  <img src="https://github.com/ishaanshekhawat/ishaanshekhawat/blob/main/Gift%20Suggestions%20Website%20Project.png" alt="Gift Suggestions Website Project.png">
-</p>
-
-- **[GiftSuggestions.io](https://giftsuggestions.io/)** — An AI-based gift suggestion website.
+- **[Cube Semantic Layer](https://github.com/ishaanshekhawat/Cube_Semantic_Layer)** — Natural-language analytics on top of the Stock Market Intelligence Pipeline.
+- **[Stock Market Intelligence Pipeline](https://github.com/ishaanshekhawat/Stock-Market-Intelligence-Pipeline)** — A data engineering pipeline that ingests hourly OHLCV price data for 7 US equities, computes technical indicators via SQL-based transformations, detects anomalies, and visualises signals on a live Metabase dashboard.
+- **[HARO Email Agent](https://www.ishaanss.com/haro-ai-agent/)** — A multi-agent AI pipeline that filters journalist queries (such as HARO), uses Python code to strip prompt injections, and drafts grounded replies for human review. Tested across 2,000 queries over six weeks, it cut manual triage work while keeping a human in the loop for sending.
 - **[Log File Analysis (R)](https://www.ishaanss.com/log-file-analysis-using-r/)** — A project that parses server logs and extracts actionable insights using R.
 - **[Website Meta Tags Crawler (Python)](https://www.ishaanss.com/custom-python-seo-crawler/)** — A lightweight crawler that extracts meta tags and on-page SEO signals across sites, useful for diagnostics and bulk audits.
 
@@ -84,7 +81,7 @@
 
 ## 🎯 What I'm Looking For
 
-Open to roles in **Data Analysis**, **Business Intelligence**, **Data Engineering**, and analytics-focused Product teams. Interested in positions where I can bring both product intuition and technical data skills.
+Open to roles in **Analytics Engineering**, **Business Intelligence**, **AI Engineering**, and analytics-focused Product teams. Interested in positions where I can bring both product intuition and technical data skills.
 
 ---
 
